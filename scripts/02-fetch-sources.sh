@@ -32,10 +32,8 @@ fetch_sources()
 
 # links
 
-GLIBC_SOURCES="
-https://ftp.gnu.org/gnu/glibc/glibc-2.44.tar.xz
-https://mirrors.kernel.org/gnu/glibc/glibc-2.44.tar.xz
-https://mirrors.tuna.tsinghua.edu.cn/gnu/glibc/glibc-2.44.tar.xz
+MUSL_SOURCES="
+https://musl.libc.org/releases/musl-1.2.6.tar.gz
 "
 BUSYBOX_SOURCES="
 https://busybox.net/downloads/busybox-1.38.0.tar.bz2
@@ -54,9 +52,9 @@ mkdir -p /workspace/sources || exit 1
 
 # fetching sources
 
-fetch_sources "$GLIBC_SOURCES" "glibc-2.44.tar.xz" || exit 1
+fetch_sources "$MUSL_SOURCES" "musl-1.2.6.tar.xz" || exit 1
 fetch_sources "$BUSYBOX_SOURCES" "busybox-1.38.0.tar.bz2" || exit 1
 fetch_sources "$GIT_SOURCES" "git-2.55.0.tar.xz" || exit 1 
 fetch_sources "$CURL_SOURCES" "curl-8.21.0.tar.xz" || exit 1
 
-printf '02-fetch-sources.sh: sucessfully downloaded all sources'
+printf '02-fetch-sources.sh: sucessfully downloaded all sources\n'
