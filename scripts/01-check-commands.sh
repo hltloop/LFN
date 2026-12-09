@@ -16,4 +16,7 @@ check_command 'tar'
 
 if [ "$pass" -eq 1 ]; then
 	printf "01-check-commands.sh: all required commands found\n"
+	exit 0
 fi
+
+exit 1
