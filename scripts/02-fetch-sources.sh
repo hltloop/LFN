@@ -5,10 +5,15 @@
 # $1 = sources
 # $2 = tarball name
 
-check_root()
+check()
 {
 	if [ "$(id -u)" -ne 0 ]; then
 		printf "02-fetch-sources.sh: ERROR: this scripts must be ran with root privileges\n"
+		exit 1
+	fi
+
+	if [ -z "$LFN" ]; then
+		printf "02-fetch-sources.sh: ERROR: '%s' is not defined\n" '$LFN'
 		exit 1
 	fi
 }
@@ -53,8 +58,8 @@ https://mirrors.tuna.tsinghua.edu.cn/gnu/gcc/gcc-16.2.0/gcc-16.2.0.tar.gz
 
 # checking and creating sources directory
 
-check_root
-mkdir -p /workspace/sources || exit 1
+check
+mkdir -p $LFN/tools || exit 1
 
 # fetching sources
 
