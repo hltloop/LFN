@@ -45,7 +45,7 @@ https://busybox.net/downloads/busybox-1.38.0.tar.bz2
 "
 
 LLVM_SOURCES="
-https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/LLVM-23.1.7-Linux-X64.tar.xz
+https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz
 "
 
 GIT_SOURCES="
@@ -65,7 +65,7 @@ mkdir -p $LFN/tools || exit 1
 
 fetch_sources "$MUSL_SOURCES" "musl-1.2.6.tar.gz" || exit 1
 fetch_sources "$BUSYBOX_SOURCES" "busybox-1.38.0.tar.bz2" || exit 1
-fetch_sources "$LLVM_SOURCES" "LLVM-23.1.7-Linux-X64.tar.xz" || exit 1
+fetch_sources "$LLVM_SOURCES" "llvm-project-23.1.7.src.tar.xz" || exit 1
 fetch_sources "$GIT_SOURCES" "git-2.55.0.tar.xz" || exit 1 
 fetch_sources "$CURL_SOURCES" "curl-8.21.0.tar.xz" || exit 1
 
