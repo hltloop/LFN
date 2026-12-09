@@ -44,16 +44,16 @@ BUSYBOX_SOURCES="
 https://busybox.net/downloads/busybox-1.38.0.tar.bz2
 "
 
+LLVM_SOURCES="
+https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/LLVM-23.1.7-Linux-X64.tar.xz
+"
+
 GIT_SOURCES="
 https://www.kernel.org/pub/software/scm/git/git-2.55.0.tar.xz
 "
 
-CURL_SOURCES="https://curl.se/download/curl-8.21.0.tar.xz"
-
-GCC_SOURCES="
-https://ftp.gnu.org/gnu/gcc/gcc-16.2.0/gcc-16.2.0.tar.gz
-https://mirrors.kernel.org/gnu/gcc/gcc-16.2.0/gcc-16.2.0.tar.gz
-https://mirrors.tuna.tsinghua.edu.cn/gnu/gcc/gcc-16.2.0/gcc-16.2.0.tar.gz
+CURL_SOURCES="
+https://curl.se/download/curl-8.21.0.tar.xz
 "
 
 # checking and creating sources directory
@@ -65,7 +65,7 @@ mkdir -p $LFN/tools || exit 1
 
 fetch_sources "$MUSL_SOURCES" "musl-1.2.6.tar.gz" || exit 1
 fetch_sources "$BUSYBOX_SOURCES" "busybox-1.38.0.tar.bz2" || exit 1
-fetch_sources "$GCC_SOURCES" "gcc-16.2.0.tar.gz" || exit 1
+fetch_sources "$LLVM_SOURCES" "LLVM-23.1.7-Linux-X64.tar.xz" || exit 1
 fetch_sources "$GIT_SOURCES" "git-2.55.0.tar.xz" || exit 1 
 fetch_sources "$CURL_SOURCES" "curl-8.21.0.tar.xz" || exit 1
 
