@@ -52,7 +52,7 @@ mkdir -p /workspace/sources || exit 1
 
 # fetching sources
 
-fetch_sources "$MUSL_SOURCES" "musl-1.2.6.tar.xz" || exit 1
+fetch_sources "$MUSL_SOURCES" "musl-1.2.6.tar.gz" || exit 1
 fetch_sources "$BUSYBOX_SOURCES" "busybox-1.38.0.tar.bz2" || exit 1
 fetch_sources "$GIT_SOURCES" "git-2.55.0.tar.xz" || exit 1 
 fetch_sources "$CURL_SOURCES" "curl-8.21.0.tar.xz" || exit 1
