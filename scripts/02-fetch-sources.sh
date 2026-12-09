@@ -16,16 +16,16 @@ check_root()
 fetch_sources()
 {
 	for link in $1; do
-		if curl -fL "$link" -o /workspace/sources/$2; then
+		if curl -fL "$link" -o $LFN/tools/$2; then
 			break
 		fi
 
 		printf "02-fetch-sources.sh: link '%s' failed, continuing\n" "$link"
 	done
 
-	if [ ! -f /workspace/sources/$2 ]; then
+	if [ ! -f $LFN/tools/$2 ]; then
 		printf "02-fetch-sources.sh: ERROR: all links for '%s' failed\n" "$2"
-		rm -rf /workspace/sources
+		rm -rf $LFN/tools/ 
 		exit 1
 	fi
 }
