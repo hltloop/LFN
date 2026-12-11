@@ -13,6 +13,10 @@ check_command()
 
 check_command 'curl'
 check_command 'tar'
+check_command 'git'
+check_command 'make'
+check_command 'cmake'
+check_command 'ninja'
 
 if [ "$pass" -eq 1 ]; then
 	printf "01-check-commands.sh: all required commands found\n"
